@@ -1,0 +1,423 @@
+body{
+    position: relative;
+    /* background-color: aquamarine; fallback color */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+    background-color: grey;
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("construction2.jpg");
+    
+    
+}
+
+header{
+    border-bottom: 0.1px solid transparent;
+    border-image: linear-gradient(to right, transparent, gold 20%, gold 80%, transparent) 1;
+}
+
+.companyname{
+    display: flex;
+    align-items: start;
+    padding: 20px 10px;
+    border-radius: 15px;
+    gap: 10px;
+    color: white;
+    
+}
+
+.companyname img{
+    width: 70px;
+    height: 70px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.company-text{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    
+}
+
+.company-text h2{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+}
+.company-text p{
+    padding-left: 70px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 70%;
+    text-align: end;
+}
+
+.company-text h2,
+.company-text p {
+    margin: 0;
+    padding: 0;
+}
+
+.links{
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    gap: 27px;
+    /* background-color: aquamarine; */
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    padding: 20px 40px;
+    margin: 10px 10px;
+    border-left: solid 2px grey;
+    border-bottom: solid 2px gold;
+}
+
+.links a {
+    text-decoration: none;
+    color: inherit;
+    color: white;
+    /* background-color: aquamarine; */
+    border-radius: 3px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    font-size: 15px;
+    cursor: pointer;
+    
+
+}
+
+.links a:hover{
+    /* background-color: brown; */
+    color: gold;
+    padding: 2px 5px;
+    border-bottom: 4px solid white;
+    background-image: linear-gradient(to right, transaparency, grey 20%, grey 80%, transparency) 1;
+}
+
+.welcome{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: inline-block;
+    animation: slideRight 4s ease-in-out infinite alternate;
+}
+
+@keyframes slideRight{
+    from{
+        transform: translateX(-100px);
+        opacity: 0.5;
+    }
+    to{
+        transform: translateX(500px);
+        opacity: 1.5;
+    }
+}
+
+
+.introduction-main{
+    max-width: 900px;
+    padding: 20px;
+    border-bottom: solid 1.5px grey;
+    border-right: solid 1.5px grey;
+    background-image: linear-gradient(to right, transparency, grey 20%, grey 80%, transparency) 1;
+    /* overflow: scroll; */
+    
+}
+
+.introduction-main h3{
+    display: inline-block;
+    background-color: white;
+    padding: 8px 12px;
+    border-radius: 10px;
+
+}
+
+.introduction-main p{
+    background-color: white;
+    border-radius: 5px;
+    padding: 15px 15px;
+     font-family: "Bitcount Ink", system-ui;
+     text-transform: capitalize;
+     font-weight: 100%;
+    
+}
+
+.introduction-img{
+    display: flex;
+    grid-template-columns: auto auto auto;
+    gap: 16px;
+    
+}
+
+.introduction-img img{
+    border-radius: 10px;
+}
+
+
+
+.mission-vision{
+    max-width: 900px;
+    padding: 20px;
+}
+
+.mission-vision h3{
+    background-color: white;
+    display: inline-block;
+    border-radius: 10px;
+    padding: 8px 12px;
+}
+
+.mission-vision p{
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px 15px;
+}
+
+.img1-link{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    display: flex;
+    gap: 20px;
+    padding: 5px 20px;
+    align-items: center;
+    border: solid black 3px;
+    border-radius: 20px;
+    margin: 0;
+    background-color: white;
+    max-width: 700px;
+}
+
+.link-word{
+    text-decoration: none;
+    text-align: center;
+    gap:700px;
+}
+
+.link-word h3{
+    font-weight: bolder;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+
+}
+/* 
+.img1-link a{
+    text-decoration: none;
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: bold;
+    text-decoration: solid 20px dashed;
+    display: inline-block;
+
+} */
+
+.img1{
+
+    border-radius: 15px;
+    margin: 0 auto 20px;
+    padding: 20px 20px;
+    width: fit-content;
+    display: grid;
+    gap: 25px;
+    float: right;
+    top: 20px;
+    right: 20px;
+    position: absolute;
+    margin-top: 110px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.img1 h3{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.img1 img{
+    border-radius: 8px;
+}
+
+.img1w{
+    margin: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    color: white;
+}
+
+.ceo{
+    display: grid;
+    justify-content: center;
+    align-items: center;   
+}
+
+.ceo h3{
+    text-align: center;
+    margin: 5px;
+    text-transform: uppercase;
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+
+.ceo p{
+    text-align: center;
+    margin-top: 5px;
+    text-transform: capitalize;
+    color: white;
+    margin-bottom: 40px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.ceo img{
+    display: block;
+    border-radius: 10px;
+
+    
+    
+}
+
+.company-video{
+    display: block;
+    height: auto;
+    margin: 24px auto;
+    border-radius: 10px;
+    margin-right: 55px;
+    
+}
+
+.list h2{
+     background-color: white;
+     margin: 0 auto 60px;
+     display: block;
+     padding: 15px 15px;
+     border-radius: 8px;
+     align-items: center;
+     justify-content: center;
+     width: fit-content;
+     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+     font-weight: bolder;
+    
+    
+}
+
+.list-item{
+    display: grid;
+    margin: 20px;
+}
+
+.list-item img{
+    display: block;
+    border-radius: 15px;
+
+}
+
+.list-item h3{
+    margin-left: 60px;
+    color: white;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+.list-item a{
+    text-decoration: none;
+    color: white;
+    text-transform: capitalize;
+    margin-left: 30px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin-top: 0px;
+}
+
+footer{
+    background-color: beige;
+    padding: 20px;
+    line-height: 1.8;
+}
+
+footer h3{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 1500;
+
+}
+
+footer h3:hover{
+    color: red;
+}
+
+.whatsapp{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.whatsapp img{
+    display: block;
+}
+
+.whatsapp p{
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+
+}
+
+.instagram{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.instagram img{
+    display: block;
+}
+
+.instagram p{
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+
+}
+
+.phone{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.phone img{
+    display: block;
+}
+
+.phone p{
+    margin: 0;
+    padding: 0;
+    text-transform: capitalize;
+
+}
+
+.motto{
+    text-align: center;
+    /* display: block; */
+    margin: 0px 0px 0px 20px;
+    text-transform: capitalize;
+    text-align: right;
+    color: grey;
+    opacity: 0.3;
+}
+
+.copyright{
+    text-align: start;
+    color: grey;
+    text-transform: uppercase;
+    width: fit-content;
+}
+
+.copyright:hover{
+    color: gold;
+}
+
+
+
+

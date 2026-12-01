@@ -1,0 +1,214 @@
+header{
+    /* margin: 0 40px; */
+    background-image: linear-gradient(to right, transparent, grey 20% grey 80%,transparent )1 ;
+    background-color: whitesmoke;
+    border-radius: 10px;
+    border-bottom: 3px solid gold;
+    
+}
+
+.company{
+    display: flex;
+    justify-content: start;
+
+}
+
+.company img{
+    border-radius: 10px;
+}
+
+.company-name{
+    margin: 0 10px;
+    color: black;
+
+}
+
+.company-name h3{
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    font-size: small;
+    margin-bottom: 0px;
+}
+
+.company-name p{
+    margin: 0;
+    text-transform: capitalize;
+    text-align: end;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: 30%;
+}
+
+.company-name h3 p{
+    margin: 30px 0 0;
+}
+
+
+.search{
+    /* margin: 20px; */
+    justify-content: end;
+    align-items: end;
+    top: 20px;
+    right: 50px;
+    display: block;
+    position: absolute;
+    margin-bottom: 0px;
+    
+
+input[type="text"]{
+    padding: 12px 50px;
+    border-radius: 15px;
+    background-image: url("search.png");
+    background-position: 10%;
+    background-repeat: no-repeat;
+    background-size: 20px;
+    
+
+}
+}
+
+button{
+    padding: 10px 25px;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+}
+
+
+.links{
+    position: relative;
+    margin: auto 120px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    /* background-color: whitesmoke; */
+    padding: 10px 10px;
+    border-bottom: solid gold;
+    /* border-radius: 10px; */
+
+
+}
+
+.links a{
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    color: grey;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    
+}
+
+.links a:hover{
+    color: red;
+}
+
+body{
+    background-color: grey;
+    /* padding: 0 20px 0; */
+    width: 0 20px 0;
+    background-image: url("construction2.jpg");
+    background-repeat: no-repeat;
+    /* width: 100%; */
+    background-size: cover;
+}
+
+.rcnumber{
+    float: right;
+    margin: 5px 40px 0px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    color: white;
+}
+
+.rcnumber:hover{
+    color: gold;
+}
+
+.welcome {
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    display: inline-block;
+    animation: slideRight 4s ease-in-out infinite alternate;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+@keyframes slideRight {
+    from {
+        transform: translateX(-200px);
+        opacity: 0.5;
+    }
+    to {
+        transform: translateX(700px);
+        opacity: 1;
+    }
+}
+
+.img{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 150px;
+    border-bottom: solid 1px grey ;
+    padding-bottom: 25px;
+    background-image: linear-gradient(to right, transparent grey 80% 20% grey, transparent, to );
+
+}
+
+.img img{
+    border-radius: 10px;
+
+}
+
+.img a{
+    text-decoration: none ;
+    background-color: white;
+    padding: 10px 20px;
+    border-radius: 10px;
+    color: brown;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bolder;
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+.img a:hover{
+    color: black;
+    background-color: aquamarine;
+}
+
+.img img a{
+    display: flexbox;
+}
+.introduction{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    display: block;
+    width: 30%;
+    margin: 5px 0px 0px;
+    border: solid 2px gold;
+    justify-content: center;
+    align-items: center;
+    margin-left: 150px;
+    border-radius: 15px;
+    box-sizing: border-box;
+    background-color: lig;
+}
+
+.introduction img{
+    background-size: cover;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+.introduction p{
+    text-align: center;
+    text-transform: capitalize;
+    padding: 2px 15px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+

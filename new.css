@@ -1,0 +1,95 @@
+.list-head{
+    background-color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: bolder;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 10px 10px 10px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 18px;
+    display: flex;
+
+}
+
+.image-main{
+    /* display: grid; */
+}
+
+.main-list{
+    display: flex;
+    grid-template-columns: repeat(4 300px);
+    gap: 20px;
+    justify-content: center;
+}
+
+.list{
+   text-align: center;
+}
+
+.list img{
+    border-radius: 10px;
+}
+
+.list p{
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: bold;
+    margin: 0 0 10px
+}
+
+.list a{
+    text-decoration: none;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: smaller;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 0 20px;
+    color: green;
+}
+
+.list a:hover{
+    color:blue;
+
+}
+
+.dropdown{
+    position: relative;
+}
+.dropbtn{
+    cursor: crosshair;
+    padding: 10px 10px;
+    border: none;
+    font-size: 16px;
+    background-color: #4CAF50;
+    color: white;
+}
+
+.dropdown-content{
+    display: none;
+    position: absolute;
+    background-color: black;
+    min-width: 160px;
+}
+
+.dropdown-content a{
+    color: white;
+    padding: 10px 10px;
+    text-decoration: none;
+    display: block;
+
+}
+
+.dropdown-content a:hover{
+    background-color: #ddd;
+    color: black;
+}
+
+.dropdown:hover .dropdown-content{
+    display: block;
+}
+
+.btn:hover{
+    background-color: #3e8e41;
+}

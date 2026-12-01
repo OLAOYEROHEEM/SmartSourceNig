@@ -1,0 +1,142 @@
+.sample{
+    margin-left: 10px;
+    display: flex;
+    border: solid black 1px;
+    text-align: center;
+}
+
+.sample img{
+    border-radius: 9px;
+    text-align: center;
+}
+
+.sample-text{
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.sample-text h3,a{
+    margin: 30px 0 0px;
+}
+
+.sample1{
+    display: flex;
+    gap: 10px;
+    margin: 20px 0 0;
+}
+
+
+.sample1-text{
+    margin: 20px 0;
+    text-align: center;
+
+} 
+
+.sample1-text h3, a{
+    margin: 30px 0 0;
+}
+
+/* input[type="text"] {
+  width: 70%;
+  /* box-sizing: border-box; */
+  border: 1px solid grey;
+  border-radius: 4px;
+  font-size: 16px;
+  background-color: white;
+  background-image: url("search.png");
+  background-position: 10px center;
+  background-size: 20px 20px;
+  background-repeat: no-repeat;
+  padding: 12px 20px 12px 40px;
+}
+
+.button{
+    padding: 14px 10px;
+    border-radius: 10px;
+    background-color: white;
+    border: solid grey 1px;
+    margin-left: 10px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-style: italic;
+    text-transform: capitalize;
+}
+
+table{
+    width: 600px;
+    border-collapse: collapse;
+    height: 400px;
+    text-transform: capitalize;
+    
+}
+
+th{
+    background-color: red;
+    color: white;
+}
+
+th, td{
+    text-align: center;
+    padding: 5px;
+    /* border: solid black 1px; */
+}
+
+tr:nth-child(odd){
+    background-color: black;
+    color: white;
+}
+
+tr:nth-child(even){
+    background-color: grey;
+    color: white;
+}
+
+tr:hover th,
+tr:hover td{
+    background-color: yellow;
+}
+
+
+
+input[type="text"]{
+    padding: 20px 20px;
+    width: 70%;
+    text-transform: uppercase;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border: solid 1px grey;
+    border-radius: 10px;
+    background-size: 20px 20px;
+    background-image: url("search.png");
+    background-repeat: no-repeat;
+    background-position: 10px center;
+    margin: 20px 0 20px
+    
+
+    
+}
+
+.container{
+    display: grid;
+    grid-template-columns: auto auto auto;
+    padding: 10px;
+    background-color: blueviolet;
+    
+
+    
+
+}
+
+.container div{
+    background-color: aqua;
+    border: solid grey 4px;
+    padding: 20px 10px;
+    text-align: center;
+    font-size: 100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    border-radius: 10px;
+}
+
+.container :hover{
+    background-color: yellow;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: green;
+}
